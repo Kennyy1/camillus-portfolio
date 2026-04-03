@@ -1,0 +1,71 @@
+Camillus Ekene Njoku
+Enugu State, Nigeria
+📞 08068383476 | 09014922848
+📧 camillusnjoku@gmail.com | camillus.njoku@gouni.edu.ng
+🔗 LinkedIn | Google Scholar | ResearchGate
+Professional Summary
+Assistant Lecturer and PhD Candidate in Computer Engineering (Intelligent Systems) with a focus on machine learning, secure computing, and predictive modeling. Experienced in academic instruction, applied AI research, and full-stack development. Published author with peer-reviewed journal and conference contributions. Passionate about intelligent systems, cybersecurity, and data-driven automation.
+Research Interests
+•	Machine Learning & Deep Learning
+•	Secure & Intelligent Computing
+•	Network Intrusion Detection Systems
+•	Predictive Modeling & Optimization Algorithms
+•	Software-Defined Networks (SDN)
+•	Data Science & Analytical Systems
+Technical Skills
+AI & Data Science: Python, Scikit-Learn, Pandas, NumPy, Matplotlib
+Software Development: PHP, HTML, CSS, JavaScript
+Programming: Python, C++
+Database: MySQL
+Tools: Git, Jupyter Notebook, VS Code
+Other: Hardware Installation, IT Risk Assessment, Microsoft Office
+Teaching Experience
+Assistant Lecturer — Godfrey Okoye University, Nigeria (2024–Present)
+Courses Delivered:
+•	CSC 102 – Introduction to Problem Solving
+•	CSC 101 – Introduction to Programming (Python & C++)
+•	CSC 308 – Operating System
+•	Mentoring students in foundational computer science and algorithm design
+Research Experience
+PhD Research: Intelligent Systems for Predictive Modelling
+Enugu State University of Science and Technology (2023–Present)
+•	Developing machine-learning-based secure computing systems
+•	Focus on intrusion detection & predictive automation
+Research Assistant: Destinet Smart Technologies, Enugu (2022–Present)
+•	Conduct literature reviews and data-driven system analysis
+•	Assist in ML model development and system documentation
+Industry Experience
+Full-Stack Developer: Digital Dream ICT Academy (2019–2021)
+•	Built responsive PHP-based web applications
+•	Managed deployment & debugging of web systems
+NYSC Intern: Nigerian Airspace Management Agency (Control Tower) (2018–2019)
+•	Compiled meteorological flight reports & runway inspections
+•	Troubleshot network and communication systems
+SIWES Intern: NAMA ICT & Radar Unit (2016)
+•	Maintained radar and flight control equipment
+•	Performed system diagnostics and PC troubleshooting
+Publications
+•	Njoku, C. E., Nwobodo, L. O., & Sada, S. M. (2024). Improving the quality of service on wireless networks using an artificial neural network-based firewall intrusion system. Explorematics Journal, 5(1), Article 006. https://www.explorematicsjournal.org.ng/doc/2024/05/EXJ-V-05-N01-006.pdf
+•	Mohammed, S., Nwobodo, L. O., & Njoku, C. E. (2024). Certificate fraud verification model using a cluster-based classification approach. Explorematics Journal, 5(1), Article 007. https://www.explorematicsjournal.org.ng/doc/2024/05/EXJ-V-05-N01-007.pdf
+•	Nwobodo-Nzeribe, N. H., Njoku, C. E., & Shamsudeen, M. S. (2025). Greedy feature selection and decision tree algorithms for DDoS attack detection in software software-defined network. International Journal of Research Publication and Reviews, 6(4), 204–209. https://ijrpr.com/uploads/V6ISSUE4/IJRPR41337.pdf
+•	Nwobodo-Nzeribe, N. H., Mohammed, S. S., & Njoku, C. E. (2025). Development of a monkeypox prediction model using deep learning and Grey Wolf Optimization (GWO) algorithm. International Journal of Research Publication and Reviews, 6(4), 195–203. https://ijrpr.com/uploads/V6ISSUE4/IJRPR41336.pdf
+Conference Presentations
+ESUT Faculty of Engineering International Conference, 2023
+•	Njoku, C. E., Nwobodo, L. O., & Ahiazu, H. C. (2023). Random Forest-based smart firewall intrusion system for wireless networks. In Proceedings of the ESUT Faculty of Engineering International Conference.
+•	Mohammed, S. S., Nwobodo, L. O., & Njoku, C. E. (2023). Development of a smart certificate fraud detection system using machine learning techniques. In Proceedings of the ESUT Faculty of Engineering International Conference.
+Education
+PhD in Computer Engineering (Intelligent Systems)
+Enugu State University of Science and Technology (2023–Present)
+M.Eng. in Computer Engineering (Software Engineering)
+Enugu State University of Science and Technology (2021–2023)
+Distinction 
+B.Eng. in Computer Engineering
+Michael Okpara University of Agriculture, Umudike (2012–2017)
+Second Class Honors - Upper Division
+SSCE
+Mater Ecclesiae Seminary School, Nguru Aboh Mbaise, Imo State (2004–2010)
+FSLC
+Ikenegbu Layout Nursery and Primary School, Owerri, Imo State (1998–2004)
+Referees
+Available upon request.
+
